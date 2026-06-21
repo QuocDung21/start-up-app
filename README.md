@@ -1,6 +1,20 @@
-# Welcome to your Expo app 👋
+# Expo SDK 56 base
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+This is an Expo SDK 56 application using Expo Router protected routes, native
+tabs on iOS and Android, custom tabs on web, and SDK 56 inline native modules.
+
+## Project boundaries
+
+```text
+app/              Expo Router routes and layouts only
+src/core/         App providers and navigation implementations
+src/features/     Feature screens and business code
+src/shared/       Reusable UI, hooks, and utilities
+src/native/       Expo SDK 56 inline Swift/Kotlin modules
+```
+
+Keeping the router shell in `app/` does not prevent web reuse. Expo Router web
+uses the same routes, while reusable code remains under `src/`.
 
 ## Get started
 
